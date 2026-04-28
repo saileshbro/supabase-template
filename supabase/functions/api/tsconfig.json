@@ -1,0 +1,16 @@
+{
+  "extends": "../../../packages/config/tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node", "deno"],
+    "paths": {
+      "@workspace/api": ["../../../packages/api/src/index.ts"],
+      "@workspace/db": ["../../../packages/db/src/index.ts"],
+      "@workspace/env/server": ["../../../packages/env/src/server.ts"],
+      "@trpc/server": ["../../../packages/api/node_modules/@trpc/server"],
+      "@trpc/server/*": ["../../../packages/api/node_modules/@trpc/server/*"],
+      "@supabase/supabase-js": ["../../../packages/api/node_modules/@supabase/supabase-js"],
+      "dotenv/config": ["../../../packages/env/node_modules/dotenv/config"]
+    }
+  },
+  "include": ["*.ts", "*.d.ts"]
+}

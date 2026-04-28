@@ -1,0 +1,61 @@
+{
+  "name": "supabase-template",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*",
+      "tools/*",
+      "supabase"
+    ],
+    "catalog": {
+      "@base-ui/react": "^1.3.0",
+      "@trpc/client": "^11.14.1",
+      "@trpc/server": "^11.14.1",
+      "@types/deno": "^2.5.0",
+      "@types/node": "^25.5.0",
+      "better-auth": "^1.2.7",
+      "date-fns": "^4.1.0",
+      "dotenv": "^17.3.1",
+      "hono": "^4.12.8",
+      "typescript": "^5",
+      "vite": "npm:@voidzero-dev/vite-plus-core@latest",
+      "vite-plus": "latest",
+      "vitest": "npm:@voidzero-dev/vite-plus-test@latest",
+      "zod": "^4.3.6"
+    }
+  },
+  "type": "module",
+  "scripts": {
+    "ready": "vp fmt && vp lint && vp run test -r && vp run build -r",
+    "dev": "pnpm --parallel --filter @workspace/web --filter @workspace/supabase --filter @workspace/docs run dev",
+    "mobile": "pnpm --filter @workspace/mobile start",
+    "prepare": "vp config",
+    "build": "vp run build -r",
+    "check-types": "vp run check-types -r",
+    "lint": "vp run lint -r",
+    "lint:fix": "vp run lint:fix -r",
+    "db:generate": "vp run db#db:generate",
+    "db:seed": "pnpm --filter @workspace/db seed",
+    "supabase": "supabase",
+    "functions:serve": "supabase functions serve api --no-verify-jwt --workdir . --env-file supabase/.env",
+    "test": "vp run test -r",
+    "validate:deno": "node tools/validate-deno-imports.js"
+  },
+  "devDependencies": {
+    "@types/deno": "catalog:",
+    "@types/node": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "overrides": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "pnpm@10.32.1"
+}

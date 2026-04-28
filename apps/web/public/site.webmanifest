@@ -1,0 +1,17 @@
+{
+  "name": "IPO Notifier",
+  "short_name": "IPO Notifier",
+  "description": "Free email alerts for Nepal Stock Exchange IPOs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

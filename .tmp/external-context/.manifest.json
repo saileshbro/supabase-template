@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-23T00:00:00Z",
+  "libraries": {
+    "vite": {
+      "files": [
+        {
+          "filename": "browser-externalization-warning.md",
+          "topic": "browser externalization warning",
+          "tech_stack": "React web app with Vite/Rolldown",
+          "fetched": "2026-03-23T00:00:00Z",
+          "source": "Context7 API"
+        },
+        {
+          "filename": "build-and-graph-isolation.md",
+          "topic": "build configuration and dependency graph isolation",
+          "tech_stack": "React web app with Vite/Rolldown",
+          "fetched": "2026-03-23T00:00:00Z",
+          "source": "Context7 API"
+        }
+      ]
+    }
+  }
+}

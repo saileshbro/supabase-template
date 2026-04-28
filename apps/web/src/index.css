@@ -1,0 +1,92 @@
+@config "../tailwind.config.js";
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #fafafa;
+    --foreground: #09090b;
+    --card: #ffffff;
+    --card-foreground: #09090b;
+    --popover: #ffffff;
+    --popover-foreground: #09090b;
+    --primary: #09090b;
+    --primary-foreground: #fafafa;
+    --secondary: #f4f4f5;
+    --secondary-foreground: #18181b;
+    --muted: #f4f4f5;
+    --muted-foreground: #71717a;
+    --accent: #f4f4f5;
+    --accent-foreground: #18181b;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: rgba(0, 0, 0, 0.1);
+    --input: rgba(0, 0, 0, 0.06);
+    --ring: #18181b;
+    --radius: 0.5rem;
+    --video-fade: #fafafa;
+    --liquid-glass-bg: rgba(0, 0, 0, 0.04);
+    --liquid-glass-border: rgba(0, 0, 0, 0.12);
+    --liquid-glass-strong-bg: rgba(0, 0, 0, 0.06);
+    --liquid-glass-strong-border: rgba(0, 0, 0, 0.14);
+  }
+
+  .dark {
+    --background: #000000;
+    --foreground: #fafafa;
+    --card: #0a0a0a;
+    --card-foreground: #fafafa;
+    --popover: #0a0a0a;
+    --popover-foreground: #fafafa;
+    --primary: #ffffff;
+    --primary-foreground: #000000;
+    --secondary: #18181b;
+    --secondary-foreground: #fafafa;
+    --muted: #18181b;
+    --muted-foreground: #a1a1aa;
+    --accent: #27272a;
+    --accent-foreground: #fafafa;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: rgba(255, 255, 255, 0.1);
+    --input: rgba(255, 255, 255, 0.05);
+    --ring: #ffffff;
+    --video-fade: #000000;
+    --liquid-glass-bg: rgba(255, 255, 255, 0.02);
+    --liquid-glass-border: rgba(255, 255, 255, 0.1);
+    --liquid-glass-strong-bg: rgba(255, 255, 255, 0.03);
+    --liquid-glass-strong-border: rgba(255, 255, 255, 0.15);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Space Grotesk", sans-serif;
+  }
+}
+
+@layer utilities {
+  .liquid-glass {
+    background: var(--liquid-glass-bg);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--liquid-glass-border);
+  }
+
+  .liquid-glass-strong {
+    background: var(--liquid-glass-strong-bg);
+    backdrop-filter: blur(50px);
+    border: 1px solid var(--liquid-glass-strong-border);
+  }
+
+  .video-gradient-dual {
+    background: linear-gradient(
+      to bottom,
+      var(--video-fade) 0%,
+      transparent 20%,
+      transparent 80%,
+      var(--video-fade) 100%
+    );
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7c3aed" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c1029" media="(prefers-color-scheme: dark)" />
+
+    <title>IPO Notifier — NEPSE IPO email alerts</title>
+    <meta
+      name="description"
+      content="Free email alerts for Nepal Stock Exchange (NEPSE) IPOs. Get notified when new issues open — precision data for investors."
+    />
+    <meta
+      name="keywords"
+      content="NEPSE, IPO, Nepal Stock Exchange, IPO alerts, Nepal IPO, MeroShare, stock market Nepal"
+    />
+    <meta name="author" content="IPO Notifier" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="__SITE_URL__/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="IPO Notifier" />
+    <meta property="og:title" content="IPO Notifier — NEPSE IPO email alerts" />
+    <meta
+      property="og:description"
+      content="Free email alerts for Nepal Stock Exchange (NEPSE) IPOs. Subscribe once, get notified when new issues drop."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content="__SITE_URL__/favicon.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="IPO Notifier — NEPSE IPO email alerts" />
+    <meta
+      name="twitter:description"
+      content="Free email alerts for Nepal Stock Exchange (NEPSE) IPOs."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/favicon.svg" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var k = "ipo-notifier-theme";
+        var s = localStorage.getItem(k);
+        var m = s === "light" || s === "dark" || s === "system" ? s : "system";
+        var dark;
+        if (m === "light") dark = false;
+        else if (m === "dark") dark = true;
+        else dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

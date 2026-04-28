@@ -1,0 +1,31 @@
+{
+  "tasks": {
+    "serve": "supabase functions serve api --no-verify-jwt"
+  },
+  "imports": {
+    "@supabase/functions-js/edge-runtime": "jsr:@supabase/functions-js@2/edge-runtime.d.ts",
+    "@workspace/api": "../../../packages/api/src/index.ts",
+    "@workspace/auth": "../../../packages/auth/src/server.ts",
+    "@workspace/db": "../../../packages/db/src/index.ts",
+    "@workspace/db/schema": "../../../packages/db/src/schema.ts",
+    "@workspace/env/server": "../../../packages/env/src/server.ts",
+    "@workspace/email": "../../../packages/email/src/index.tsx",
+    "@trpc/server": "npm:@trpc/server@11.14.1",
+    "@trpc/server/adapters/fetch": "npm:@trpc/server@11.14.1/adapters/fetch",
+    "@t3-oss/env-core": "npm:@t3-oss/env-core@0.13.11",
+    "better-auth": "npm:better-auth@1.2.7",
+    "better-auth/adapters/drizzle": "npm:better-auth@1.2.7/adapters/drizzle",
+    "better-auth/plugins": "npm:better-auth@1.2.7/plugins",
+    "better-auth/client": "npm:better-auth@1.2.7/client",
+    "@better-auth/expo": "npm:@better-auth/expo@1.2.7",
+    "dotenv/config": "npm:dotenv@16.4.5/config",
+    "dotenv": "npm:dotenv@16.4.5",
+    "drizzle-orm": "npm:drizzle-orm@0.45.1",
+    "drizzle-orm/pg-core": "npm:drizzle-orm@0.45.1/pg-core",
+    "drizzle-orm/postgres-js": "npm:drizzle-orm@0.45.1/postgres-js",
+    "postgres": "npm:postgres@3.4.8",
+    "resend": "npm:resend@6.9.4",
+    "zod": "npm:zod@4.3.6"
+  },
+  "nodeModulesDir": "auto"
+}
